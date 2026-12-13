@@ -8,11 +8,11 @@ permissions:
 jobs:
   validate-and-build:
     runs-on: ubuntu-latest
-    env:
-      POSTGRES_PASSWORD: ${{ github.sha }}
     steps:
       - uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955
         with:
           persist-credentials: false
-      - run: docker compose config --quiet
-      - run: docker compose build backend-api frontend
+      - run: |
+          export POSTGRES_PASSWORD="$(openssl rand -hex 24)"
+          docker compose config --quiet
+          docker compose build backend-api frontend

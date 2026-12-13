@@ -4,6 +4,7 @@ const redisUrl = process.env.REDIS_URL || `redis://${process.env.REDIS_HOST || '
 
 const cache = createClient({
   url: redisUrl,
+  disableOfflineQueue: true,
   socket: {
     reconnectStrategy: (retries) => Math.min(retries * 100, 3000)
   }
