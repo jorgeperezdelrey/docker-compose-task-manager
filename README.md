@@ -1,6 +1,6 @@
 # Docker Compose Task Manager
 
-[![DevSecOps CI](https://github.com/jorgemusin2005-droid/docker-compose-task-manager/actions/workflows/devsecops.yml/badge.svg?branch=main)](https://github.com/jorgemusin2005-droid/docker-compose-task-manager/actions/workflows/devsecops.yml)
+[![DevSecOps CI](https://github.com/jorgeperezdelrey/docker-compose-task-manager/actions/workflows/devsecops.yml/badge.svg?branch=main)](https://github.com/jorgeperezdelrey/docker-compose-task-manager/actions/workflows/devsecops.yml)
 
 A **five-service Kanban board** for practising container deployment and service checks. Create a task, assign a teammate and move it to Done. Then open **Servicios** to see how each part of the stack is responding.
 
